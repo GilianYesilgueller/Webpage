@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "bGaOKx14HUI=",
+  "success": true,
+  "projectFilePath": "C:\\Temp\\Webpage\\Blazor Webpage\\Blazor Webpage\\Blazor Webpage.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gilia\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.0\\microsoft.aspnetcore.app.internal.assets.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

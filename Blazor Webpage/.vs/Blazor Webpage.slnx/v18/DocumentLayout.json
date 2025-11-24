@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\Webpage\\Blazor Webpage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E3F667C-090D-4788-BDBA-650E1BDA3C1B}|Blazor Webpage\\Blazor Webpage.csproj|c:\\temp\\webpage\\blazor webpage\\blazor webpage\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E3F667C-090D-4788-BDBA-650E1BDA3C1B}|Blazor Webpage\\Blazor Webpage.csproj|solutionrelative:blazor webpage\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E3F667C-090D-4788-BDBA-650E1BDA3C1B}|Blazor Webpage\\Blazor Webpage.csproj|c:\\temp\\webpage\\blazor webpage\\blazor webpage\\components\\layout\\component.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E3F667C-090D-4788-BDBA-650E1BDA3C1B}|Blazor Webpage\\Blazor Webpage.csproj|solutionrelative:blazor webpage\\components\\layout\\component.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Temp\\Webpage\\Blazor Webpage\\Blazor Webpage\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Blazor Webpage\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Temp\\Webpage\\Blazor Webpage\\Blazor Webpage\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Blazor Webpage\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T19:54:41.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Component.razor",
+              "DocumentMoniker": "C:\\Temp\\Webpage\\Blazor Webpage\\Blazor Webpage\\Components\\Layout\\Component.razor",
+              "RelativeDocumentMoniker": "Blazor Webpage\\Components\\Layout\\Component.razor",
+              "ToolTip": "C:\\Temp\\Webpage\\Blazor Webpage\\Blazor Webpage\\Components\\Layout\\Component.razor",
+              "RelativeToolTip": "Blazor Webpage\\Components\\Layout\\Component.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T19:54:31.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
